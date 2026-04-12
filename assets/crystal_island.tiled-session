@@ -1,17 +1,25 @@
 {
-    "activeFile": "maps/home.tmx",
+    "activeFile": "maps/level_1.tmx",
     "expandedProjectPaths": [
-        "tilesets",
         "maps",
+        "tilesets",
         "."
     ],
     "fileStates": {
         "maps/home.tmx": {
-            "scale": 4,
+            "scale": 1.5,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 132.25,
-                "y": 475.25
+                "x": 392.66666666666663,
+                "y": 151.33333333333331
+            }
+        },
+        "maps/level_1.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 392.66666666666663,
+                "y": 275.3333333333333
             }
         },
         "tilesets/main_lev_build_1.tsx": {
@@ -28,7 +36,7 @@
     "map.lastUsedFormat": "tmx",
     "map.width": 1024,
     "openFiles": [
-        "maps/home.tmx",
+        "maps/level_1.tmx",
         "tilesets/main_lev_build_1.tsx",
         "tilesets/main_lev_build_2.tsx"
     ],
@@ -36,6 +44,7 @@
     "recentFiles": [
         "tilesets/main_lev_build_2.tsx",
         "tilesets/main_lev_build_1.tsx",
+        "maps/level_1.tmx",
         "maps/home.tmx"
     ],
     "tileset.lastUsedFormat": "tsx",
