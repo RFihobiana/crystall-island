@@ -1,0 +1,47 @@
+{
+    "activeFile": "maps/home.tmx",
+    "expandedProjectPaths": [
+        "tilesets",
+        "maps",
+        "."
+    ],
+    "fileStates": {
+        "maps/home.tmx": {
+            "scale": 4,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 132.25,
+                "y": 475.25
+            }
+        },
+        "tilesets/main_lev_build_1.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "tilesets/main_lev_build_2.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "/home/rfihobiana/Documents/projects/game/crystall-island/assets/CrystalWorld_v1.1/02. Crystal World",
+    "map.height": 1024,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 1024,
+    "openFiles": [
+        "maps/home.tmx",
+        "tilesets/main_lev_build_1.tsx",
+        "tilesets/main_lev_build_2.tsx"
+    ],
+    "project": "crystal_island.tiled-project",
+    "recentFiles": [
+        "tilesets/main_lev_build_2.tsx",
+        "tilesets/main_lev_build_1.tsx",
+        "maps/home.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.useTransparentColor": true
+}
