@@ -1,9 +1,9 @@
 {
     "activeFile": "maps/level_1.tmx",
     "expandedProjectPaths": [
-        "maps",
+        ".",
         "tilesets",
-        "."
+        "maps"
     ],
     "fileStates": {
         "maps/home.tmx": {
@@ -15,11 +15,11 @@
             }
         },
         "maps/level_1.tmx": {
-            "scale": 1.5,
-            "selectedLayer": 5,
+            "scale": 3,
+            "selectedLayer": 0,
             "viewCenter": {
-                "x": 392.66666666666663,
-                "y": 275.3333333333333
+                "x": 114,
+                "y": 168.66666666666669
             }
         },
         "tilesets/main_lev_build_1.tsx": {

@@ -8,18 +8,19 @@
 #include <SFML/Window/Event.hpp>
 #include <SFML/Window/Keyboard.hpp>
 #include <SFML/Window/VideoMode.hpp>
-#include <cstddef>
-#include <iostream>
+#include <memory>
 #include <stdexcept>
 #include <tmxlite/Layer.hpp>
 #include <tmxlite/ImageLayer.hpp>
+#include <utility>
 
 Game::Game()
 : m_window()
-, m_view(m_window.getDefaultView())
+, m_view()
 , m_scroll_speed(sf::Vector2f(40.f, 0.f))
 , m_map() {
     config_window();
+    m_view = m_window.getDefaultView();
 
     if(!m_map.load("./assets/maps/level_1.tmx")) {
         throw std::runtime_error("Failed to load map");
@@ -28,7 +29,7 @@ Game::Game()
     load_textures();
     load_sprites();
 
-    m_view.zoom(0.2f);
+    m_view.zoom(0.25f);
     m_view.setCenter(
         0.f,
         m_map.getTileCount().y * m_map.getTileSize().y * 0.25
@@ -45,11 +46,9 @@ void Game::config_window() {
 void Game::load_textures() {
     const auto& tilesets = m_map.getTilesets();
     for(const auto& tileset: tilesets) {
-        sf::Texture texture;
-        texture.loadFromFile(tileset.getImagePath());
-        m_textures.push_back(
-            texture
-        );
+        std::unique_ptr<sf::Texture> texture(new sf::Texture());
+        texture->loadFromFile(tileset.getImagePath());
+        m_textures.push_back( std::move(texture));
     }
 }
 
@@ -67,18 +66,19 @@ void Game::process_layer(const tmx::Layer::Ptr& layer) {
         auto& image_layer = layer->getLayerAs<tmx::ImageLayer>();
         const auto map_size = m_map.getTileSize() * m_map.getTileCount();
         
-        sf::Texture texture;
-        texture.loadFromFile(image_layer.getImagePath());
-        texture.setRepeated(true);
-        texture.setSmooth(false);
-        m_textures.push_back(texture);
+        std::unique_ptr<sf::Texture> texture(new sf::Texture());
+        texture->loadFromFile(image_layer.getImagePath());
+        texture->setRepeated(true);
+        texture->setSmooth(false);
+        m_textures.push_back(std::move(texture));
 
-        sf::Sprite sprite(m_textures[m_textures.size() - 1]);
+        sf::Sprite sprite(*m_textures[m_textures.size() - 1]);
         const auto texture_rect = sf::IntRect(
             0, 0,
             map_size.x,
             map_size.y / 2
         );
+        sprite.setPosition(0, 0);
         
         sprite.setTextureRect(texture_rect);
         m_sprites.push_back(sprite);

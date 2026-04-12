@@ -2,6 +2,7 @@
 
 #include <SFML/Graphics/View.hpp>
 #include <SFML/System/Vector2.hpp>
+#include <memory>
 #include <tmxlite/Layer.hpp>
 #include <tmxlite/Map.hpp>
 #include <SFML/Graphics.hpp>
@@ -33,6 +34,6 @@ class Game {
         sf::Vector2f m_scroll_speed;
 
         tmx::Map m_map;
-        std::vector<sf::Texture> m_textures;
+        std::vector<std::unique_ptr<sf::Texture>> m_textures;
         std::vector<sf::Sprite> m_sprites;
 };
