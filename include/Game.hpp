@@ -35,5 +35,8 @@ class Game {
 
         tmx::Map m_map;
         std::vector<std::unique_ptr<sf::Texture>> m_textures;
+        std::vector<std::unique_ptr<sf::Texture>> m_bg_textures;
         std::vector<sf::Sprite> m_sprites;
+
+        sf::Vector2f m_spawn_player;
 };

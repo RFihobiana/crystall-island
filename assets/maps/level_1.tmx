@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <map version="1.10" tiledversion="1.12.1-8-g449813058" orientation="orthogonal" renderorder="right-down" width="150" height="30" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="4">
  <tileset firstgid="1" source="../tilesets/main_lev_build_2.tsx"/>
- <imagelayer id="2" name="background_far" locked="1" offsetx="12.2119" offsety="-0.0258561" parallaxx="0.2" repeatx="1">
+ <imagelayer id="2" name="background_far" offsetx="-1.2881" offsety="-1.02586" parallaxx="0.2" repeatx="1">
   <image source="../CrystalWorld_v1.1/02. Crystal World/background01.png" width="480" height="270"/>
  </imagelayer>
- <imagelayer id="3" name="background_mid" locked="1" offsetx="2.81818" offsety="120.333" repeatx="1">
+ <imagelayer id="3" name="background_mid" locked="1" offsetx="0.151513" offsety="119" repeatx="1">
   <image source="../CrystalWorld_v1.1/02. Crystal World/background02.png" width="480" height="270"/>
  </imagelayer>
- <imagelayer id="5" name="background_near" locked="1" offsetx="19" offsety="212" repeatx="1">
+ <imagelayer id="5" name="background_near" locked="1" offsetx="0.333333" offsety="212" repeatx="1">
   <image source="../CrystalWorld_v1.1/02. Crystal World/background03.png" width="480" height="270"/>
  </imagelayer>
  <layer id="4" name="background_tile" width="150" height="30">
