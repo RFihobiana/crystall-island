@@ -13,6 +13,7 @@
 #include <stdexcept>
 #include <tmxlite/Layer.hpp>
 #include <tmxlite/ImageLayer.hpp>
+#include <tmxlite/ObjectGroup.hpp>
 #include <tmxlite/TileLayer.hpp>
 #include <utility>
 
@@ -147,7 +148,13 @@ void Game::process_layer(const tmx::Layer::Ptr& layer) {
     }
     
     else if (layer->getType() == tmx::Layer::Type::Object) {
-        // const auto& layer_object = layer->getLayerAs<tmx::Layer:>();
+        const auto& layer_object = layer->getLayerAs<tmx::ObjectGroup>();
+        for(const auto& object: layer_object.getObjects()) {
+            if(object.getName() == "spawn_player") {
+                m_spawn_player.x = object.getPosition().x;
+                m_spawn_player.y = object.getPosition().y;
+            }
+        }
     }
 }
 

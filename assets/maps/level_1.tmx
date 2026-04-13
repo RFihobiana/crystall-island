@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1-8-g449813058" orientation="orthogonal" renderorder="right-down" width="150" height="30" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="4">
+<map version="1.10" tiledversion="1.12.1-8-g449813058" orientation="orthogonal" renderorder="right-down" width="150" height="30" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="5">
  <tileset firstgid="1" source="../tilesets/main_lev_build_2.tsx"/>
  <imagelayer id="2" name="background_far" offsetx="-1.2881" offsety="-1.02586" parallaxx="0.2" repeatx="1">
   <image source="../CrystalWorld_v1.1/02. Crystal World/background01.png" width="480" height="270"/>
@@ -79,10 +79,12 @@
 </data>
  </layer>
  <objectgroup id="7" name="collision">
-  <object id="1" name="spawn_player" x="76" y="371.333">
-   <point/>
-  </object>
   <object id="2" x="1" y="432.5" width="325" height="47.5"/>
   <object id="3" x="326.087" y="443" width="25.913" height="36.913"/>
+ </objectgroup>
+ <objectgroup id="8" name="spawn_place">
+  <object id="4" name="spawn_player" x="202.5" y="353.5">
+   <point/>
+  </object>
  </objectgroup>
 </map>
